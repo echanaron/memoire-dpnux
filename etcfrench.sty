@@ -1,0 +1,27 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Complément aux conventions françaises de babel
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ProvidesPackage{etcfrench}
+
+\frenchbsetup{og = «, fg = »} % Guillemets français qui se comportent comme tels
+\def\frenchcontentsname{Sommaire} % Pour que la TOC s'appelle Sommaire
+\addto\captionsfrench{\def\tablename{Tableau}} % Pour que les « table » s'appellent « tableau »
+
+% Dégager les abréviations latines dans la bibliographie (et al…)
+\DefineBibliographyStrings{french}{
+	andothers = {et coll.}
+}
+
+% Utilisation du \ieme de babel au lieu de \superscript pour numéroter les éditions
+\DeclareFieldFormat{edition}{
+	\ifinteger{#1}
+	{#1{\ifthenelse{\equal{#1}{1}}{\iere}{\ieme}}~\bibstring{edition}}
+	{#1}
+}
+
+% In dans les articles de recherche ?
+
+\endinput

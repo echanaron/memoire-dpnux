@@ -1,0 +1,154 @@
+% Options de génération de PDF
+\RequirePackage{expl3} % Fonctionnalités expérimentales
+\ExplSyntaxOn
+\pdf_version_gset:n{1.7} % Nécessaire pour l'inclusion de pdfs récents sans se prendre d'avertissements
+\ExplSyntaxOff
+
+\documentclass{etcreport}
+
+\usepackage{etcfrench}
+\usepackage{xurl} % Pour couper les URL n'importe où, et ainsi résoudre les problèmes de césure
+
+\hyphenation{e-xem-ple}
+
+% Figures
+\usepackage{longtable} % Tables multilignes
+\usepackage{wrapfig} % Figures insérées au milieu du texte
+
+% Macros de signification
+\newcommand{\foreign}[1]{\emph{#1}} % Mots en langue étrangère
+\newcommand{\work}[1]{\emph{#1}} % Ouvrages (titres de livres, art, etc.)
+\newcommand{\object}[1]{\emph{#1}} % Objets d'étude
+\newcommand{\lastname}[1]{\textsc{#1}} % Noms de famille
+\newcommand{\numeral}[1]{\oldstylenums{#1}} % Nombres dans le corps du texte
+\newcommand{\century}[1]{\textsc{#1}} % Siècles
+
+% Citations
+\newcommand{\quotebox}[2]{\awesomebox[secondarycolor]{2pt}{\faAngleDoubleLeft}{secondarycolor}{\textit{« #1 »} \flushright--- #2}}
+
+% Images
+\usepackage{subcaption}
+\usepackage{copyrightbox} % Mention d'auteur à côté des images
+
+\newcommand{\sourcebox}[2]{
+	\ifthenelse{\equal{#2}{}}
+	{#1}
+	{\copyrightbox[b]{#1}{source : #2}}
+}
+
+%\graphicspath{images}
+\newcommand{\floatimage}[3][1]{\begin{figure} \centering \sourcebox{\includegraphics[width=#1\textwidth]{images/#2}}{#3} \end{figure}}
+\newcommand{\floatpdf}[4][1]{\begin{figure} \centering \sourcebox{\includegraphics[page=#4, width=#1\textwidth]{images/#2}}{#3} \end{figure}}
+\newcommand{\lfloatimage}[4][1]{\begin{figure} \centering \sourcebox{\includegraphics[width=#1\textwidth]{images/#2}}{#3} \caption{#4} \label{fig:#2} \end{figure}}
+\newcommand{\lfloatpdf}[5][1]{\begin{figure} \centering \sourcebox{\includegraphics[page=#4, width=#1\textwidth]{images/#2}}{#3} \caption{#5} \label{fig:#2} \end{figure}}
+\newcommand{\placedimage}[3][1]{\begin{figure}[H] \centering \sourcebox{\includegraphics[width=#1\textwidth]{images/#2}}{#3} \end{figure}}
+\newcommand{\placedpdf}[4][1]{\begin{figure}[H] \centering \sourcebox{\includegraphics[page=#4, width=#1\textwidth]{images/#2}}{#3} \end{figure}}
+
+\newcommand{\sideimage}[2][.25]{\begin{wrapfigure}{R}{#1\textwidth} \centering \includegraphics[width=0.25\textwidth]{images/#2} \end{wrapfigure}}
+
+\newcommand{\selectfigurefont}{\fontsize{10}{15}\selectfont}
+
+% Termes usuels
+\newcommand{\airliquide}{Air Liquide}
+\newcommand{\digfactory}{\foreign{Digital Factory}}
+\newcommand{\factory}{\foreign{Factory}}
+
+\newcommand{\figref}[1]{figure~\ref{fig:#1}}
+
+\bibliography{references.bib}
+
+\title{La valeur méthodologique\\de l'entretien semi-directif}
+\author{Étienne \lastname{Chanaron}}
+
+\abstract{french}{
+L'entretien semi-directif est un outil de base de la recherche UX, et, à ce titre, utilisé dans quasiment toutes les études.
+Néanmoins, le statut à lui donner ne fait pas concensus parmi les professionnels de l'UX.
+Constitue-t-il un élément méthodologique central de l'exploration, ou est-ce lui faire trop d'honneur que de le distinguer
+d'une simple conversation préliminaire permettant de mieux comprendre le sujet ?
+S'il est un réel élément de méthode, comment lui assurer une certaine rigueur malgré la souplesse de sa forme ?
+
+En première partie, je replace l'entretien semi-directif dans son {contexte} en rappelant ce que cherche
+véritablement à faire la recherche UX et en le remettant en perspective face à ce qui est considéré comme le plus rigoureux
+en fait de méthodes, à savoir la démarche quantitative.
+
+Ensuite, dans un deuxième chapitre, je détaille la pratique de l'entretien semi-directif,
+et c'est là l'originalité de ce mémoire, à partir de ce qu'on en dit dans {d'autres disciplines} antérieures à l'UX
+qui en font usage.
+
+Enfin, dans un dernier temps, je raconte ma propre {expérience} en la matière dans un sujet de pure recherche UX
+traité en stage.
+}
+\keywords{french}{UX, recherche, entretien, semi-directif, méthodologie}
+
+\abstract{english}{
+The semi-structured interview is a basic tool in UX research, and, as such, used in almost all studies.
+However, there is no consensus among UX professionals about the status to be given to it.
+Does it constitute a central methodological element of exploration, or is it doing it too much honor to distinguish it
+from a simple preliminary conversation allowing you to better understand the subject?
+If it is a real element of method, how can we ensure a certain rigor despite the flexibility of its form?
+
+In the first part, I place the semi-structured interview in its context by recalling what is the real purpose
+of UX research and putting it into perspective against what is considered the most rigorous
+in terms of methods, namely the quantitative approach.
+
+Then, in a second chapter, I detail the practice of the semi-structured interview,
+and this is the originality of this dissertation, based on what is said about it in other disciplines prior to UX
+who use it.
+
+Finally, lastly, I recount my own experience in this area in a subject of pure UX research treated in training.
+}
+
+\keywords{english}{UX, research, interview, semi-structured, methodology}
+
+\acknowledgements{
+Remerciements avant tout à \emph{Arnaud Lacaze} pour son implication lors de la rédaction de mon mémoire,
+par ses recommandations avisées et toujours pratiques, et le temps qu'il m'a consacré, à peu près tous les quinze jours
+à partir du moment où je me suis lancé dans la collecte de contenu.
+%malgré un accident l'ayant conduit à l'hôpital.
+
+Je remercie aussi \emph{Nicolas Esposito} pour ses conseils tranchés, mais par là-même pertinents, qui m'ont conduit à réfléchir
+et à adopter ce sujet.
+
+Il est juste aussi de mentionner dans cette liste de remerciements \emph{Rachel Donnat}, qui, en plus de m'avoir appris davantage
+sur l'entretien qu'elle n'a tenté de me le faire croire, m'a aussi partagé de nombreux contacts à interroger.
+
+Merci à \emph{Frédéric Fuchs} pour un entretien remarquable, montrant une expérience à la fois précise et pleine de recul
+de l'entretien semi-directif.
+
+Je n'oublie pas non plus dans mes remerciements \emph{Sylvie Daumal},
+que je n'ai pas eu l'honneur d'impliquer directement dans mon mémoire, mais dont le livre \work{Design d'expérience utilisateur},
+en expliquant avec méthode et simplicité un métier en construction, aux contours indéfinis, constituée autour d'une démarche
+empruntant à d'anciennes disciplines, m'a été particulièrement utile.
+
+Remerciements enfin à mes collègues d'{\airliquide}, à ceux qui ont pris le temps de participer à mon étude :
+\emph{Adrien},
+\emph{Alessandro},
+\emph{Baptiste},
+\emph{Fanny},
+\emph{Fatima},
+\emph{Kheira},
+\emph{Marion},
+\emph{Sidonie} et
+\emph{Vanessa}.
+J'ai repris vos idées et conseils, et même parfois, j'ai pris soin de vous citer au détour d'un paragraphe
+quand vous avez eu l'heur d'une expression particulièrement frappante.
+
+Je mentionnerai enfin \emph{Dakota} et \emph{Florian}, des camarades de Gobelins qui ont joué un rôle important
+dans ma réflexion par leurs connaissances antérieures à l'école, respectivement en journalisme et en sociologie.
+}
+
+\begin{document}
+
+\input{chapters/introduction.tex}
+\input{chapters/contexte.tex}
+\input{chapters/entretien.tex}
+\input{chapters/pratique.tex}
+\input{chapters/conclusion.tex}
+
+\appendix
+\appendixpage
+%\addappheadtotoc
+
+\input{chapters/appendices.tex}
+
+\end{document}

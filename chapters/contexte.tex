@@ -1,0 +1,531 @@
+\chapter{L'expérience utilisateur}
+
+L'entretien semi-directif étant un outil de sciences humaines ayant une histoire bien plus ancienne que l'UX,
+cette partie permettra de le replacer dans le contexte précis de la recherche UX.
+Aussi essayerons-nous d'en éclaircir les buts, les objets d'étude et les outils auxquels elle a recours.
+
+En somme nous proposons-nous de faire de ce chapitre un état des lieux, nécessairement un peu subjectif,
+puisque comme dit en introduction, les professionnels du secteur eux-mêmes, ne parviennent pas à se mettre
+d'accord sur une définition. \cite{lallemand-ux-sans-consensus}
+
+L'entretien semi-directif s'inscrivant essentiellement dans une démarche d'investigation,
+nous aborderons ici l'UX sous l'angle de la \emph{compréhension} de l'expérience utilisateur
+--- la « recherche ».
+
+\section{Définition}
+
+\subsection{Le terme « expérience utilisateur »}
+
+\index{Psychologie}
+On attribue généralement l'origine de la discipline à Don Norman, qui lui a donné son nom.
+Notons que Norman, après des études de génie électrique, a présenté une thèse de doctorat en psychologie mathématique,
+branche de la psychologie qui étudie les processus cognitifs par la modélisation mathématique,
+signe supplémentaire, s'il en était besoin de la diversité des savoirs à l'origine de l'UX.
+
+Selon le NNGroup,
+« ``L'expérience utilisateur'' englobe tous les aspects de l'interaction de l'utilisateur final
+avec l'entreprise, ses services et ses produits. »
+\cite{nngroup-définition-ux}
+
+Norman explique le terme qu'il a créé par une petite histoire, tirée de sa propre expérience
+de designer d'expérience utilisateur chez Apple :
+Celle du particulier découvrant l'informatique dans les années \numeral{1980},
+qui sort une boîte en carton du coffre de sa voiture,
+l'ouvre, considère l'ordinateur qu'il vient d'acquérir et se demande avec inquiétude comment
+il va bien pouvoir faire fonctionner la machine qu'il a sous les yeux.
+L'UX est l'expérience de cette personne face à ce produit.
+
+Ayant travaillé sur cette expérience, Norman considère qu'il a amélioré le produit dans sa globalité.
+La renommée dont bénéficie Apple aujourd'hui, adopté comme un style de vie allant bien au-delà des produits vendus,
+ne peut que justifier la culture d'entreprise initiée à cette époque.
+
+\placedimage[.5]{boîte-lenovo}{Fabien \lastname{Sanglard}}
+
+Un informaticien qui s'est fait connaître dans le milieu pour ses analyses de codes sources de logiciels
+historiques, résume en quelques phrases
+\footnote{Fabien \lastname{Sanglard}, \work{\foreignlanguage{english}{Thinkpad Carbon X1: First hour}}, \url{www.fabiensanglard.net}}
+une expérience d'achat d'un ordinateur :
+
+\quotebox{J'ai passé commande sur lenovo.com et j'ai reçu le colis une semaine plus tard.
+L'expérience de déballage a été décevante. En quinze ans auprès d'Apple,
+j'ai sans doute pris des habitudes de luxe, leurs produits vous criant au premier contact :
+``Nous y mettons tant de soin que même l'emballage doit être somptueux''.}{Fabien Sanglard}
+
+\subsection{La conception centrée sur l'utilisateur}
+
+La recherche utilisateur est profondément une démarche psychologique. Son but est de comprendre l'utilisateur
+dans ses émotions : la frustration ou la gratification voire la joie qu'il a pu trouver à utiliser notre produit.
+Il s'agit d'une affaire de perception et de ressenti.
+L'on comprend alors qu'une démarche de recherche utilisateur passera par l'observation d'individus uniques en interaction
+avec un service --- pas forcément physique, d'ailleurs.
+Il s'agit du fondement du design d'expérience utilisateur.
+\cite{daumal-design-ux}
+
+La norme ISO~13~407 formalise les processus d'une telle conception, avec pour objectif l'utilisabilité des systèmes.
+En \numeral{2010}, la norme ISO~9~241-210 reprend la précédente et la complète. On peut la résumer par les points suivants :
+\begin{itemize}
+\item comprendre les utilisateurs ;
+\item les impliquer tout au long de la conception ;
+\item de manière itérative ;
+\item l'équipe de conception doit être pluridisciplinaire ;
+\item la conception porte sur l'ensemble de l'expérience de l'utilisateur.
+\end{itemize}
+
+Remarquons la mention de l'implication des utilisateurs dans la conception.
+Une démarche réellement centrée sur l'utilisateur ne peut pas se contenter de prendre des mesures à distance.
+L'entretien paraît donc un vecteur indispensable.
+
+\section{Disciplines cousines}
+
+\quotebox{Le \foreign{design thinking}, c'est des conneries.
+C'est quoi, la méthode UX ? Des sondages, des entretiens, des \foreign{focus groups}.
+Ça fait cinquante ans que ça existe ; l'UX n'a rien inventé !}{Alessandro}
+
+Ce qu'on appelle aujourd'hui l'UX est une démarche dont les moyens existent sans doute
+depuis aussi longtemps que l'on conçoit des produits. L'UX n'a plus qu'à récolter les travaux théoriques et pratiques
+développés dans l'industrie au cours des dernières décennies.
+
+J'emploie à dessein le mot « cousines », suggérant une parenté, dans le titre de cette partie.
+En effet, les disciplines présentées dans cette partie
+ont précédé l'UX et lui ont apporté des outils et des manières de raisonner, suite à des partages de compétences
+et de processus.
+C'est ce qui donne à l'UX à la fois sa richesse et sa disparité.
+
+Aussi nous sera-t-il très utile de nous appuyer sur cette expérience acquise au cours de plus d'un siècle et demi de pratique
+et d'acquis théoriques. C'est ce que nous ferons au chapitre~\ref{chapter:entretien} consacré spécifiquement à l'entretien.
+Pour ce qui est de l'UX, l'entretien semi-directif, que nous étudions dans ce mémoire, est en vérité universellement répandu,
+même dans des contextes où toute autre méthode semble avoir été mise de côté.
+
+\subsection{L'ergonomie}
+\label{part:ergonomie}
+
+\index{Ergonomie}
+\index{Facteur humain}
+Mentionnons d'abord l'\emph{ergonomie}, qui trouve son origine pendant la seconde guerre mondiale.
+L'ingénieur Alphonse Chapanis, par ailleurs le créateur du pavé numérique
+et auteur de \work{Human Factors in Systems Engineering},
+est considéré comme l'inventeur de l'ergonomie par ses travaux visant à améliorer la sécurité du bombardier B-17.
+En éliminant l'explication du \emph{facteur humain} des accidents pour travailler sur l'agencement du tableau de bord,
+il est probablement l'initiateur du principe fondamental exposé par Norman dans \work{Le Design des objets du quotidien}
+\cite{norman-design-objets-quotidien}
+dans un chapitre dédié (\emph{Erreur humaine ? Non, mauvaise conception}),
+à savoir que les erreurs ne doivent pas d'abord être imputées à l'utilisateur,
+mais à l'inadéquation du produit qu'on met entre ses mains.
+
+La démarche qu'il emploie, à base de petits groupes d'utilisateurs observés sur des scénarios reproduisant
+l'utilisation réelle, est encore largement appliquée de nos jours dans toutes sortes de secteurs, y compris en recherche UX.
+
+De fait, son étude met en évidence un risque de confusion entre les commandes des volets et du train d'atterrissage
+induit par l'agencement des commandes secondaires de l'avion, comme on peut le constater en \figref{ihm-b17}.
+Grâce à ses travaux, des guides rouges seront ajoutés de part et d'autre des interrupteurs, réduisant ainsi
+le taux d'accidents avec ces avions.
+\footnote{Cf. David \lastname{Hall}, \work{Pilot error, Chapanis and the shape of things to come}, \url{www.uxdesign.cc}}
+
+\lfloatimage[.6]{ihm-b17}{David \lastname{Hall}}{Risque de confusion sur le tableau de bord du B-17}
+
+\index{IHM}
+Son nom est associé à son collègue Paul Fitts, énonciateur de la célèbre loi d'ergonomie qui porte son nom,
+largement appliquée en IHM aux mouvements de souris pour optimiser l'emplacement des contrôles,
+que nous mentionnons en sa qualité de psychologue. Autre signe que, dès l'origine, ce que nous appelons aujourd'hui
+UX s'est nourri de multiples compétences.
+
+\index{Oculométrie}
+L'ergonomie a recours au test utilisateur et à la mesure de l'expérience : par exemple le pourcentage d'erreurs.
+Elle n'implique pas forcément un grand nombre d'utilisateurs, mais place sa démarche dans l'observation précise
+de l'utilisation du produit.
+Son « protocole », consiste souvent à proposer un scénario à l'utilisateur et d'observer très rigoureusement ses réactions
+et la manière dont il effectue ses tâches : décompte des clics, mouvements des yeux…
+
+\quotebox{L'ergonomie, c'est un ensemble de règles.}{Baptiste}
+
+\index{IHM}
+\index{Mapping}
+En plus d'une démarche d'observation et d'expérimentation,
+l'ergonomie fournit un certain nombre de règles de design à appliquer aux interfaces,
+obtenues par une recherche de plusieurs dizaines d'années, dont fait partie la loi de Fitts évoquée ci-dessus.
+L'agencement (\foreign{mapping}) des boutons sur une plaque de cuisson (cf.~\figref{plaques-de-cuisson})
+en constitue un exemple très classique, cité par Norman,
+la règle étant que l'agencement des contrôles doit correspondre à leurs effets.
+\cite{norman-design-objets-quotidien}
+
+\lfloatimage{plaques-de-cuisson}{Don \lastname{Norman}}{Contrôles d'une plaque de cuisson}
+
+\subsection{Le marketing}
+
+\index{Marketing}
+Mentionnons encore le \emph{marketing}, fortement implanté dans le milieu de l'entreprise et de la conception des produits,
+dont le but est de concevoir le produit qui se vendra le mieux à une \emph{cible} donnée.
+Le marketing laisse la part belle aux méthodes quantitatives sur un large éventail d'utilisateurs.
+
+Quand un professionnel de l'UX tente d'expliquer son quotidien à son entourage, comme j'ai pu en faire l'expérience,
+il se trouve toujours quelqu'un pour associer la description faite avec le marketing.
+De fait, l'UX lui a emprunté tout un vocabulaire --- fortement anglicisé --- et une boîte à outils :
+\foreign{personas}, \foreign{focus groups}, tests~A/B, etc.
+Et en effet, l'UX, en améliorant l'adéquation des produits avec leur clientèle, partage des objectifs avec le marketing.
+
+\placedimage{astérix-marketing}{Astérix}
+
+\index{Manipulation}
+Néanmoins, il y a quelques distinctions à faire. Tout d'abord, leurs buts sont susceptibles de diverger en pratique.
+En effet, le marketing peut volontairement frustrer l'utilisateur, par exemple dans le but de favoriser des achats
+compulsifs.
+Autrement dit, les objectifs de vente n'impliquent pas forcément une expérience utilisateur entièrement positive.
+Un exemple connu est la mention mensongère et manipulatoire de la \figref{ouigo-achat-compulsif},
+tentant volontairement d'augmenter le stress de l'utilisateur et venant surcharger l'interface dans le seul but
+de le pousser à l'achat.
+\footnote{Qu'on ne se méprenne pas, c'est bien la fin que je critique ici ; la manipulation à des fins d'amélioration
+de l'UX existe aussi couramment, par exemple en ajoutant un indicateur fictif sur un champ de recherche
+afin de donner aux utilisateurs l'impression que la machine est en train de traiter leur demande, alors que les résultats
+pourraient apparaître instantanément.}
+
+\lfloatimage[.6]{ouigo-achat-compulsif}{Émilie \lastname{Larose}}{Mention incitant à un achat compulsif}
+
+\quotebox{Quelqu'un m'a dit un jour, alors que je lui décrivais la démarche UX, que ce dont je parlais ressemblait plus
+à du marketing qu'à du design. Il est probable que certaines méthodes se rejoignent, mais la différence est sans doute
+dans l'objectif. Le marketing se concentre sur la promesse, l'UX design tente de la tenir.}
+{David Serrault, cité par Sylvie Daumal \cite{daumal-design-ux}}
+
+De manière plus profonde, le résultat du marketing est un pourcentage de vente.
+C'est pourquoi le marketing fait un usage si intensif de méthodes quantitatives et travaille tant sur des moyennes.
+
+Enfin, tout cours de marketing approfondi mentionne des théories de politiques de prix et d'autres considérations économiques,
+tout à fait hors de propos en recherche UX, les objectifs financiers ayant été normalement définis avant l'étude.
+
+\subsection{Les sciences humaines}
+
+\index{Psychologie}
+\index{Sciences humaines|see{Psychologie}}
+
+% On entend toujours parler de l'entretien en sciences humaines
+Norman ou Fitts, par exemple, des noms souvent évoqués en UX, sont tous deux titulaires de doctorats (\foreign{PhD})
+en psychologie, avant d'avoir appliqué leur science à l'ergonomie de produits industriels.
+De nombreux ouvrages de sciences humaines proposent d'explorer la méthode de l'entretien :
+par exemple \work{L'entretien compréhensif}, auquel il est de nombreuses fois fait référence dans ce mémoire,
+mais aussi \work{Les méthodes de l'entretien en sciences sociales}, \work{L'entretien en psychologie clinique}, etc.
+
+% L'entretien permet de comprendre les gens
+L'entretien a originellement été développé par les sciences humaines très longtemps avant
+que l'UX ne s'en empare (cf.~chapitre~\ref{chapter:entretien}), et bien que le champ d'action puisse différer
+(thérapie, éducation, recherche, conception de service…),
+il s'agit toujours du même outil, et son utilité est essentiellement la même,
+à savoir saisir par la discussion approfondie avec des individus
+quelque chose de général de la finesse de l'\emph{expérience} humaine.
+
+% La psychologie et l'UX
+La psychologie est tout particulièrement apte à rendre compte du ressenti, des émotions de l'utilisateur.
+La pyramide de Maslow, représentée en figure~\ref{fig:maslow}, par exemple, est une constante des cours d'UX, à Gobelins en particulier.
+Quant à l'entretien en psychologie, il est souvent non-directif.
+
+\lfloatimage[.8]{maslow}{Wikipédia}{Un célèbre outil de psychologie comportementale utilisé en UX}
+
+% La rigueur scientifique des sciences humaines
+Le terme même de « \emph{sciences} humaines » indique un travail souvent publié dans des ouvrages de recherche académique,
+relus et commentés, ce qui suggère une certaine rigueur méthodique ne pouvant qu'intéresser le chercheur UX.
+
+\subsection{Le journalisme}
+
+\index{Journalisme}
+La recherche UX peut à plusieurs égards s'apparenter à du journalisme, qui lui aussi, fait un usage intensif de
+l'entretien (la célèbre \foreign{interview}) pour ses propres enquêtes.
+\cite{rémond-interview, maltais-écriture-journalistique}
+Le chercheur UX n'est-il pas lui aussi un enquêteur venu comprendre un monde qui lui est étranger
+de manière à en rendre compte --- le lectorat dans le cas du journalisme, le commanditaire en UX.
+
+Le produit du travail du journalisme, le résultat de l'étude, est publié pour le plus grand nombre.
+Par conséquent, sa méthode sera automatiquement commentée, ses observations débattues et contestées.
+Son style doit être synthétique, clair, concis afin d'être compris. Il soignera tout particulièrement la forme,
+les tournures, l'orthographe. Voilà une attention à la qualité qui doit être source d'inspiration pour nous, chercheurs UX.
+
+Cette obligation de professionnalisme due à la publication du travail, non auprès de pairs comme dans les sciences humaines,
+mais directement au public, justifie que nous nous intéressions aux enseignements du journalisme,
+ce que nous ferons aussi au chapitre~\ref{chapter:entretien}.
+
+\section{L'approche quantitative}
+
+Il existe en recherche UX deux grandes familles de méthodes.
+D'une part celles dites « qualitatives », auxquelles appartient l'entretien semi-directif, objet d'étude de ce mémoire.
+D'autre part, les méthodes « quantitatives », associées ou opposées aux premières,
+selon la sensibilité et la compétence du chercheur UX. La bibliographie n'est pas unanime,
+mais la tendance en théorie est au partenariat entre les deux approches. En pratique, c'est autre chose,
+comme nous le verrons dans cette partie.
+
+\subsection{Définition}
+\label{part:quanti-définition}
+
+Selon notre propre définition,
+on appellera méthode quantitative toute méthode qui vise à comprendre l'utilisateur par de la \foreign{data},
+c'est-à-dire toute méthode qui :
+\begin{enumerate}
+\item Décrit numériquement l'expérience de l'utilisateur.
+\item Repose sur la loi des grands nombres.
+\end{enumerate}
+
+Par conséquent, une méthode consistant à collecter des données chiffrées sur un site internet à fort trafic
+(taux de rebond, nombre de clics…) sera considérée quantitative : elle chiffre l'expérience et nécessite
+un très fort taux de participation pour que les résultats seuls permettent de tirer des conclusions.
+Cette méthode sera indiscutable, mais elle n'informera que sur un point très précis et restreint de l'expérience.
+
+\index{Oculométrie}
+En revanche, nous considérerons l'oculométrie effectuée en laboratoire avec cinq participants comme qualitative.
+En effet, la mesure permettra ici d'observer plus précisément ce qu'a fait l'utilisateur, mais, seule, elle ne signifie rien,
+dans le sens où elle n'est pas statistiquement significative.
+Afin d'interpréter les résultats, un entretien est nécessaire.
+Autrement dit, il s'agit d'une variante de l'entretien où on propose à l'utilisateur d'interagir sous nos yeux avec le produit
+avant de s'enquérir de son expérience.
+
+C'est dans ce sens-là que Norman affirme dans \work{Le Design des objets du quotidien} :
+« Le marketing utilise traditionnellement des études quantitatives à grande échelle, faisant largement appel
+à des groupes de discussion (jusqu'à des centaines de personnes),
+des enquêtes et des questionnaires (dizaines de milliers). » \cite{norman-design-objets-quotidien}
+
+\subsection{La maturité UX}
+\label{part:maturité-ux}
+
+Dans une page bien connue,
+le Norman Nielsen Group définit la « maturité UX » (cf.~\figref{maturité-ux})
+comme le degré d'acquisition de la démarche UX dans l'entreprise.
+Plus une entreprise a de maturité UX, plus elle place l'expérience utilisateur au cœur de la conception de ses services.
+\cite{nngroup-maturité-ux}
+
+Initialement, des entreprises peuvent partir avec un concept novateur ou un produit techniquement brillant.
+Les considérations d'UX s'imposent quand on s'aperçoit de problèmes d'utilisabilité.
+
+\lfloatimage{maturité-ux}{NNGroup}{La maturité UX}
+
+\index{Reproductibilité}
+Au dernier stade, le NNGroup qualifie le niveau ultime de maturité UX, le niveau 6, de \emph{« reproductible »}.
+Bien que ses auteurs n'expliquent pas ce qu'ils entendent par là, le terme est intéressant :
+La \emph{reproductibilité} est historiquement l'apanage de la science.
+Karl Popper, dont l'œuvre a eu une profonde influence sur la pensée contemporaine à propos de la science,
+emploie ce terme comme critère discriminant de ce qui est expérience scientifique et ce qui ne l'est pas
+\footnote{Karl \lastname{Popper}, \work{La Logique de l'expérience scientifique}, \numeral{1934}},
+si bien que ce terme est inséparable de l'expérience scientifique.
+Que le NNGroup qualifie ainsi la démarche UX la plus accomplie n'est pas anodin :
+il rattache implicitement l'UX au protocole, à la science, au nombre.
+
+\emph{Ce que n'est pas la démarche qualitative.} L'entretien n'est pas de la science. L'entretien est l'observation
+d'un individu unique et personnel, qui ne peut être réduit à des nombres, comme le dit l'adage bien connu en ergonomie :
+« l'utilisateur moyen n'existe pas ».
+
+Les statistiques, le fait de chiffrer les utilisateurs, en revanche, est bel et bien une démarche scientifique.
+L'approche quantitative serait-elle la cerise sur le gâteau méthodologique ? L'apogée de la démarche de recherche UX ?
+Ou alors un complément indispensable ? Ou un simple moyen dont l'usage dépend de l'objet de la recherche ?
+
+\subsection{Complexe d'infériorité}
+
+\placedimage{xkcd-quanti}{xkcd}
+
+Les chiffres ont une aura spécifique ; ils séduisent tout de suite. On a l'impression d'avoir plus approché la vérité
+quand on a produit un tableau de chiffres que quand on a rédigé une dissertation. C'est une illusion, évidemment.
+Mais illusion tenace. Les gens que j'ai interrogés ont généralement un complexe d'infériorité face au « quanti ».
+Ou du moins expriment le besoin de tenir une position ne faisant pas usage du quanti.
+Se développe l'idée que les méthodes numériques sont plus nobles, plus précises, plus rigoureuses.
+Les designers UX sont complexés à l'idée de ne pas maîtriser ce genre de techniques.
+Si on ne les pratique pas, c'est une question de goût et de compétences, me dit-on pour se justifier.
+
+\quotebox{Si on ne fait pas de quanti, c'est une question de compétences :
+mieux vaut faire appel à un cabinet de conseil.}{Vanessa}
+\quotebox{Ici, chez {\airliquide}, on n'a pas la compétence.}{Adrien}
+\quotebox{Le quanti, c'est tuer une mouche avec un bazooka.}{Alessandro}
+\quotebox{C'est plus compliqué de traiter des données quanti que de lire quelques réponses.}{Marion}
+\quotebox{J'en ai déjà fait [du quanti], mais c'est super dur !}{Sidonie}
+\quotebox{Je suis incapable de lire des données quanti.}{Rachel}
+\quotebox{J'ai été embauché pour mettre en œuvre une démarche quantitative.}{Baptiste}
+
+Le chiffre étant le domaine du scientifique, les méthodes quantitatives sont vues comme demandant une formation particulière
+pour être utilisés. Il faudrait, pour mener une étude quantitative, des compétences spéciales qui ne relèvent pas de l'UX
+à proprement parler.
+J'ai l'exemple de mon maître de stage, qui ne songerait pas à effectuer une étude quantitative
+sans faire appel à un cabinet spécialisé.
+
+\section{Utilisation des méthodes quantitatives}
+
+\subsection{Un outil de conception}
+
+\quotebox{Si mon entretien ne sert qu'à compter le nombre de clics, autant faire du quanti.}{Sidonie}
+
+Sur un site internet, typiquement, la récupération de données quantitatives se fera, en quelque sorte,
+en branchant un capteur informatique sur un élément du site
+--- par exemple sur un bouton de manière à compter le nombre total de clics.
+Des outils comme Google Analytics sont conçus spécifiquement pour permettre l'acquisition de ce genre de données.
+
+\paragraph{Signaler des problèmes}
+Si on s'aperçoit que, mettons, 70~\% des utilisateurs abandonnent une expérience d'achat en cours de route,
+c'est peut-être parce que l'expérience d'achat est désagréable ou qu'il y a un bug quelque part.
+Les statistiques serviront donc d'indice. Soit le problème est évident, auquel cas il n'y a plus qu'à le corriger,
+soit il faudra mener des entretiens ou effectuer davantage de mesures afin de le cerner.
+\paragraph{Tester un prototype}
+Inversement, si on a des doutes entre deux conceptions d'un site, on peut les comparer en séparant le trafic
+du site entre les deux conceptions et garder celle des deux qui aura remporté le plus de suffrages.
+\footnote{C'est ce qu'on appelle des tests A/B.}
+\index{Tests A/B}
+
+\index{KPI}
+Évidemment, ce n'est pas une méthode magique : D'une part, il faut bien définir des indicateurs significatifs
+(les fameux KPI\footnote{\foreign{Key Performance Indicator} --- indicateur clef de performance.}) de la réussite du produit.
+Et d'autre part, s'ils donnent des statistiques, ils ne disent rien sur la qualité de l'expérience,
+en en occultant complètement la dimension émotionnelle.
+Toutefois, l'approche quantitative dans ces deux situations peut permettre de gagner du temps en signalant
+les problèmes les plus évidents.
+C'est en tout cas une approche de la recherche UX principalement orienté vers des considérations de design,
+d'ingénierie ou de recherche en ergonomie : agencement d'une IHM, commandes les plus utilisées, palette de couleurs…
+
+\subsection{Un outil de communication}
+\label{part:un-outil-de-communication}
+
+Au-delà de la réelle valeur méthodologique de l'approche quantitative,
+elle continue à fasciner par la promesse de vérité qu'elle porte : il suffirait de mesurer, de compter,
+bref d'adopter une méthode scientifique pour affirmer de façon indiscutable.
+Face au classique argument d'autorité du « c'est prouvé scientifiquement » ou « les scientifiques disent que »,
+il n'y a plus rien à répliquer. La science a parlé.
+
+Quasiment toutes les personnes que j'ai interrogées pour les besoins du présent mémoire m'ont parlé de
+l'avantage que représente le chiffre pour \emph{convaincre un commanditaire}, surtout quand celui-ci
+a été formé dans des disciplines ayant un usage privilégié du chiffre : ingénierie, commerce ou marketing,
+ce qui est le cas la plupart du temps dans les multinationales industrielles,
+comme celles où j'ai travaillé jusqu'à présent (Amadeus, Thales puis Air Liquide).
+
+La citation qui suit, tirée d'une conférence d'UX
+\footnote{Conférence « L'importance des études qualitatives pour éclairer les résultats des études quantitatives »
+donnée au Nord Conversion Day (1{\up{st}} edition) en juin \numeral{2015}.
+Avant d'ajouter \emph{dans la même conférence}, suite à la question d'un collègue d'une autre agence d'UX :
+« Oui, bien sûr, nous aussi, on fait du quanti ! »},
+est assez significative :
+\quotebox{J'ai mes résultats quali. Après, si ça leur fait plaisir, je peux mettre des chiffres [rire].}{Rachel}
+
+Si bien que l'on se retrouve en pratique à invoquer des pourcentages sans aucune valeur statistique dans des études
+d'utilisabilité, tout à fait sérieuses par ailleurs, simplement parce que ça fait plus crédible.
+
+Outre la fascination religieuse pour les chiffres, une autre raison de l'aura des méthodes quantitatives vient
+de la facilité de présentation et de la concision du chiffre : quelques statistiques bien senties donnent en une phrase
+une représentation frappante de la réalité.
+Classiquement, un \foreign{pitch} auprès d'un investisseur commencera \foreign{toujours} en assénant quelques chiffres
+\footnote{Voir le célèbre modèle couleur jaune bouton d'or de Bpifrance,
+utilisé par à peu près toutes les \foreign{startups} de France en phase de lancement :
+les premières \foreign{slides} contiennent l'emplacement pour pas moins de cinq chiffres,
+chacun étant assorti de son pictogramme.
+L'intelligence est partie en congés ; cette accroche typiquement anglo-saxonne repose uniquement sur l'émotion,
+ce qui n'est pas dénué de fondement.
+S'en affranchir serait une faute, puisque la concurrence en use avec profit. De toute manière, pour ce que ça coûte…
+Je me demande simplement jusqu'à quel point les professionnels de l'investissement en sont dupes, habitués qu'ils sont
+du procédé.
+Peut-être ce code de communication est-il, au-delà de son contenu, gage de professionnalisme.
+Peut-être l'argument est-il encore efficace auprès des investisseurs particuliers…}
+afin de résumer le problème traité, lesquels chiffres auront bien souvent été copiés sur Google en quelques clics,
+sans attacher aucune importance à la manière dont ils ont été initialement obtenus.
+C'est totalement ici une démarche de communication.
+
+\quotebox{50~\% du travail va vers la recherche, et 50~\% à en diffuser les résultats.}{Alessandro}
+
+Dire que les sites internet sont « 122~\% plus difficiles à utiliser pour les personnes âgées »,
+pour reprendre l'exemple de Nielsen dans l'article mettant en garde contre le
+« fétichisme des nombres » \cite{nngroup-risques-quanti},
+voilà qui a un impact bien plus immédiat qu'une longue étude de plusieurs pages sur le sujet,
+et beaucoup plus de force qu'une simple affirmation, quoique le chiffre ne porte pas en lui-même sa justification.
+
+Ce qui nous laisse d'ailleurs entrevoir que les méthodes quantitatives ne sont pas forcément plus fines ni plus précises :
+Précises, scientifiques (à condition que l'étude ait été menée sérieusement), certes, mais extrêmement pauvres
+pour décrire la réalité humaine.
+
+\subsection{Un outil de prise de décision}
+
+Terminons par une réflexion générale sur le chiffre comme outil de prise de décision fondée
+sur la déresponsabilisation. Autrement dit, le chiffre permet d'affirmer :
+« La décision ne dépend plus de nous : les faits sont là, elle s'impose d'elle-même. »
+\footnote{Dans un projet étudiant n'ayant pas réussi à se donner une direction, par exemple, 
+le vote est une solution confortable permettant d'avancer
+sans en passer par l'inconfort que constitue la reconnaissance d'un chef,
+tant pour celui qui endosse ce rôle à contrecœur que pour ceux qui l'abdiquent.
+C'est une solution qui réduit les frictions à court terme à chaque fois que se présente la difficulté,
+mais qui expose en permanence le groupe à l'éclatement d'une crise dans le cas où il y aurait un trop grand écart entre
+le concensus moyen et les préférences individuelles.
+Dans ce cas, de mon expérience, c'est la personnalité la plus forte qui l'emporte.
+Si sa posture est acceptée, il devient le chef du groupe. Sinon, il fait l'objet des rancœurs sourdes ou affichées
+des autres membres de l'équipe.}
+
+Cette utilisation du chiffre est, à mon avis, une impasse dans le cadre de la recherche UX :
+S'il existait une méthode permettant de servir l'utilisateur sans s'adresser à lui, c'est-à-dire à son insu,
+la démarche UX n'aurait plus aucun sens. Dans ce cas, changeons de métier et renonçons à toutes les avancées
+qu'il aura permises.
+
+Dans la conférence mentionnée en partie~\ref{part:un-outil-de-communication}, Rachel Donnat explique avoir décidé
+un client réticent en lui montrant des vidées de réactions d'utilisateurs face au produit.
+Ce qui suggère que la manipulation du commanditaire par une pré-supposée preuve « objective » par le chiffre
+n'est pas la dernière solution possible, mais que la pertinence de l'étude possède sa propre valeur de conviction.
+Forcément, ça demande plus d'effort (synthèse, pédagogie…), mais pour un résultat plus durable.
+
+\section{Faiblesses de l'approche quantitative}
+
+Soyons-en sûr, la science n'a pas la réponse à tout. C'est ce que nous nous proposons de démontrer à présent.
+Nous pourrions parler de la rigueur scientifique de l'acquisition à partir des protocoles reposant sur les groupes
+de contrôle, ou de la représentativité des groupes étudiés, mais nous nous bornerons à questionner l'interprétation
+des résultats.
+
+\subsection{Le paradoxe de Simpson}
+
+\quotebox{Il y a trois sortes de mensonges : les petits mensonges, les gros mensonges, et les statistiques.}{Mark Twain}
+
+Illustrons le paradoxe de Simpson avec un exemple tiré d'une étude réelle, emprunté au physicien et vulgarisateur David Louapre.
+\footnote{Cf. David \lastname{Louapre}, \work{Le paradoxe de Simpson}, \url{www.scienceetonnante.com}}
+
+\lfloatimage{paradoxe-de-simpson}{Science étonnante}{Corrélation entre décès et tabagisme}
+
+Cette étude a pour but d'établir un lien entre la consommation de tabac et l'espérance de vie.
+On conclurait presque du diagramme de gauche de la \figref{paradoxe-de-simpson}
+qu'il vaut mieux fumer afin d'augmenter son espérance de vie.
+En tout cas, le taux de mortalité est bien plus important pour les non-fumeuses interrogées que pour les fumeuses.
+Manifestement, il y a anguille sous roche…
+
+Regardons à présent le graphique de droite. Dans chaque tranche d'âge, la mortalité a été plus importante pour les fumeuses.
+Tout rentre dans l'ordre. Mais dans ce cas, pourquoi les résultats globaux s'inversent
+quand on fait la moyenne sur toutes les tranches d'âge ?
+
+Le problème vient de ce que, les non-fumeuses étant plus représentées dans chacune des tranches d'âge
+car vivant plus longtemps, elles contribuent davantage aux nombre global de décès…
+Le paradoxe de Simpson se produit lorsqu'il existe un biais caché masqué par l'échantillonnage.
+
+Quelle leçon tirer de cet exemple ?
+Au sein des statistiques elles-mêmes, il y a des précautions à observer pour assurer la validité des interprétations.
+Bien qu'il suffise d'un tableur pour visualiser le contenu d'une base de données et effectuer des statistiques,
+une connaissance réelle du sujet traité (médical, sociologique…) est nécessaire pour tirer des conclusions.
+
+\subsection{Aridité des résultats}
+
+\placedimage[.5]{xkcd-déclin}{xkcd}
+
+Les deux approches, quantitative et qualitative, font débat depuis fort longtemps en sociologie.
+L'une, l'approche quantitative, se targue d'une rigueur méthodologique indiscutable :
+on a compté précisément le nombre de clics sur un bouton, ce qui est incontestable.
+L'autre se voit comme le seul moyen de toucher du doigt la complexité humaine.
+Ainsi le sociologue Jean-Claude Kaufmann parle-t-il de la malédiction de l'entretien :
+« Entre le riche mais mou et le dur mais pauvre, il semble impossible de parvenir à un juste milieu. »
+\cite{kaufmann-entretien-compréhensif}
+
+\subsection{Peu utilisée en pratique}
+
+\quotebox{À la {\factory}, on ne fait \emph{jamais} de quanti.}{Adrien}
+
+Si on regarde ce qui se passe en entreprise, les chercheurs UX font finalement peu usage des méthodes quantitatives,
+contrairement à l'idée répandue que les deux approches, qualitatives et quantitatives, devaient impérativement marcher
+main dans la main pour assurer la validité des études. Et, ce bien que les mêmes personnes m'affirment dans la même
+conversation que « le quantitatif seul ne sert à rien ». Il s'agit d'ailleurs des deux lieux communs les plus répandus sur le sujet ;
+j'ai dû l'entendre à chaque conversation, sans que l'on sache si cette approche quantitative doive arriver en amont
+pour donner des indices quant au problème à traiter, ou en aval pour valider les résultats obtenus par approche qualitative.
+Visiblement, les deux possibilités sont pratiquées.
+
+Les raisons invoquées sont d'une part le manque de goût pour ces méthodes.
+Les chercheurs UX que j'ai rencontrés trouvent leur intérêt dans la dimension humaine de ce travail et sont rebutés
+par l'aridité des feuilles de calcul, qui finalement n'arrivent pas à rendre compte des sentiments profonds des personnes.
+
+D'autre part, le complexe précédemment signalé convainc ces chercheurs en UX d'un manque de compétences dans le domaine.
+Typiquement, mon maître de stage cette année a indiqué avoir fait appel à un cabinet spécialisé pour un besoin très spécifique.
+
+On rappellera ici que le NNGroup place l'approche quantitative (selon notre interprétation)
+comme le \emph{dernier} stade de l'adoption de la démarche UX au sein des entreprises (cf.~partie~\ref{part:maturité-ux}).
+
+%\section{Quelle approche adopter}
+
+%\begin{itemize}
+%\item{Comportementale} ce qui est observé
+%\item{Attitudinale} ce qui est dit par l'utilisateur
+%\end{itemize}

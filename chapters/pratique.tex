@@ -1,0 +1,527 @@
+\chapter{Mise en pratique}
+\label{chapter:pratique}
+
+Je me propose de décrire dans ce chapitre,
+en ayant un esprit critique sur mon propre travail et la manière dont j'ai été guidé en tant que débutant,
+à la lumière de la réflexion menée dans ce mémoire et des compétences que j'ai acquises cette année
+tant à Gobelins que par la pratique,
+une expérience de recherche utilisateur que j'ai menée moi-même.
+
+Si un de mes ex-collègues d'{\airliquide} venait à parcourir ce qui suit, qu'il soit rassuré,
+je ne parlerai que d'un sujet tout à fait mineur et sans aucun enjeu pour le groupe.
+Je veillerai en outre à ne donner aucun détail sur la {\factory} ni son fonctionnement.
+À vrai dire, j'aurais pu le traiter dans n'importe quelle agence de design ou de communication pour n'importe quel client.
+
+Je parle souvent dans cette partie à la fois de mon chef, Simon, chef de l'équipe de recherche UX,
+et de Vanessa, mon maître de stage. C'est un point qui a son importance, les deux étant intervenus régulièrement
+chacun de leur côté dans mon travail, avec certes de bons conseils, mais aussi des injonctions contradictoires.
+Simon, surtout, tient toujours absolument à se prononcer, même sur des sujets qu'il ne connaît pas,
+afin de marquer les événements de son influence.
+
+% Attention à la cohérence avec ce qui est raconté dans la suite.
+%De plus, cet exercice « d'école » aura été l'occasion pour moi de mener une étude de recherche UX en presque autonomie,
+%ayant moi-même géré les relations avec le client et la rédaction des livrables, mon maître de stage n'étant intervenu
+%que pour me guider au cours de mon travail.
+
+\section{Le sujet}
+
+\subsection{Idée générale}
+
+\sideimage{logo-air-liquide-réduit}
+Il m'a été demandé de travailler sur un intranet pour la {\digfactory} d'{\airliquide}.
+
+Le commanditaire, Fabien, est le responsable du site (\foreign{site manager}) de la {\digfactory},
+un immeuble haussmannien autour de la place de la Bastille.
+Il souhaite, par obligation légale, proposer aux employés du site un accès permanent
+aux informations de sécurité en vigueur dans le bâtiment (plan des locaux, zones de regroupement en cas d'incendie, etc.)
+
+Un site internet lui paraît naturel. Bien conscient que ces normes n'intéressent personne,
+mais, afin que ce site ait une utilité pratique, il a demandé à l'équipe de recherche UX d'en faire
+quelque chose qui réponde à un besoin pour les employés.
+
+En tant que stagiaire, et comme il n'y a aucun de ces sujets forts intéressants propres à {\airliquide} disponible
+pour moi, au lieu de travailler sur les conditions de travail de l'ouvrier soudeur, du conducteur de camion-citerne ou
+de l'analyste financier, on m'a proposé de traiter ce sujet interne à la {\factory}, avec beaucoup de temps libre
+--- du moins en théorie.
+
+On m'a donné pour modèle un Google~Site, appelé « intranet de la {\factory} », créé par Salomé,
+seule, la précédente responsable de site.
+
+% Mettre ici une capture d'écran de l'ancien site
+
+\subsection{Formalisation}
+
+Mon premier regret aura été de ne pas avoir suffisamment formalisé et clarifié les attentes de Fabien.
+Il aurait été intéressant, notamment, de remonter à l'origine du projet lors d'un point dédié avec le client,
+ce que j'ai fait plus tard en réunion sur conseil de mon chef, mais trop tard, alors que les entretiens avaient déjà
+eu lieu et que je cherchais à recentrer ma réflexion. Erreur de ma part.
+Avant tout, j'aurais dû essayer de comprendre ce que le commanditaire entendait par « intranet ».
+
+De toute manière, malgré le flou des consignes, le sujet était très simple à comprendre.
+Résumons-le en : « Que mettre dans un intranet à destination des employés de la {\digfactory} ? »
+
+\section{Le plan d'action}
+
+%À la {\factory}, les métiers sont segmentés entre la recherche UX et le design d'interfaces,
+%On le voit au fait que certains chercheurs en UX de l'équipe ne maîtrisent absolument pas le design,
+%et ne font que de la recherche UX.
+%L'inverse, en revanche, est moins vrai, tous les experts de l'interface ayant une pratique de l'UX.
+
+\subsection{Ressources de départ}
+
+Simon, le chef d'équipe, nous a rassurés en début de projet, sans plus de précisions :
+« Vous avez tout le temps nécessaire pour vous en occuper. »
+En réalité, ce temps nécessaire était borné par les propres contraintes de Fabien, le responsable de site
+et client de ce projet, qui devait être muté au début de l'été, nos fins de stages,
+et nos propres échéances dans d'autres projets.
+
+Nous avons aussi subi une pression factice, n'ayant que pour but d'entretenir une apparence d'activité
+dans un projet n'intéressant personne. Ce que j'ai pris pour un challenge : comment rendre utile un produit
+pour lequel aucun besoin n'existe ?
+
+Nous étions trois à travailler sur ce projet :
+\begin{itemize}
+\item Pauline, stagiaire en direction de projet ;
+\item Fatima, stagiaire en design d'interfaces ;
+\item moi-même, stagiaire en recherche UX.
+\end{itemize}
+Une équipe de stagiaires supervisés de loin, en somme, ce qui souligne le caractère absolument non-critique
+de l'activité à laquelle nous avons été affectés.
+
+La destinataire de mon étude était Fatima, chargée de la réalisation effective du projet.
+J'ai décidé de mon propre chef de l'impliquer à part entière dans la phase de recherche utilisateur,
+puisqu'elle avait des compétences dans le domaine ;  ce qui n'a pas beaucoup plu à mon chef,
+soit dit en passant.
+
+\subsection{Étapes}
+
+La forme du projet étant peu précise et les interrogations du commanditaire portant sur le fond,
+j'ai orienté la recherche UX de ce projet sur les besoins en information au sein de la {\factory}.
+
+\index{Questionnaire}
+J'ai pensé spontanément, très classiquement, à mener des \emph{entretiens} et un \emph{sondage}.
+C'est ce que j'ai proposé au commanditaire, fort de mes cours théoriques des Gobelins,
+avant de me voir opposer la réaction dubitative de mon maître de stage,
+absolument pas convaincue de la pertinence d'un questionnaire pour récolter le besoin des utilisateurs.
+On verra ce qu'il en a été.
+
+On m'a fait ajouter un dernier point, à savoir un \emph{audit de l'intranet existant},
+afin d'en tirer des éléments d'expérience positifs (à reproduire) et négatifs (à éviter).
+
+Vanessa et Simon, respectivement mes maître de stage et chef d'équipe ont spontanément émis des hypothèses :
+d'une part qu'il fallait distinguer les profils par ancienneté, et d'autre part qu'un intranet n'était
+pas forcément la plate-forme la plus appropriée dans notre cas.
+
+Une partie importante de l'étude a manqué, à savoir regarder ce qui était fait dans les autres entités du groupe.
+Seule Fatima l'a fait pour s'inspirer de leur design, mais je ne me suis penché que très tard sur la question.
+
+\section{Les entretiens}
+
+\subsection{La grille d'entretien}
+
+Le modèle de grille de la {\factory}, sur lequel je me suis basé, assez conséquent (trois pages), est laissé en annexe.
+Il a été entièrement visé par mon maître de stage et par mes collègues stagiaires, tous trois ayant même pris
+le temps de modifier la formulation de certaines questions.
+
+\subsubsection{Biais dans l'ordre des questions}
+
+La grille rentre rapidement dans le vif du sujet en présentant d'emblée l'intranet existant, ce qui, à mon avis,
+est une erreur.
+En effet, en orientant la question du partage d'informations sur un « intranet »,
+nous restreignons notre recherche d'information à l'idée que se fait l'utilisateur de ce type de plate-forme
+\footnote{Lorsque j'ai demandé à Frédéric Fuchs son avis sur ce sujet d'intranet,
+il m'a résumé les attentes usuelles comme suit :
+\begin{itemize}
+\item des news ;
+\item un organigramme ;
+\item des infos pratiques ;
+\item des « trucs » de DRH ;
+\item une plate-forme d'échanges pros ou informels entre les employés.
+\end{itemize}} :
+communication entre salariés, actualités de l'entreprise, procédures, etc.
+C'est d'ailleurs la majeure partie des réponses que nous avons eues.
+Je me suis rendu compte de ce biais après coup, lors de la synthèse des entretiens.
+
+C'est dommage, parce que, la plupart des utilisateurs ne connaissant pas cet intranet, c'était l'occasion de
+repartir de zéro sur leur réels besoins comme employés de la {\factory}.
+Sylvie Daumal (cf.~tableau~\ref{table:grille-intranet-daumal}), quant à elle, commence par aborder
+la question du partage d'informations \emph{avant} de parler d'intranet.
+
+De manière plus générale, mon questionnaire se place beaucoup trop en comparaison avec l'intranet existant,
+et pas du tout assez du point de vue du parcours de l'utilisateur.
+
+\subsubsection{Utilisateur, dis-moi ce que je dois faire}
+
+Notre --- je la mets au collectif, puisque mon questionnaire est censé avoir été visé par des professionnels ---
+autre erreur a été de beaucoup trop demander à l'utilisateur de nous donner des idées,
+alors qu'il aurait davantage fallu lui faire nous raconter son parcours de recherche d'informations au quotidien.
+
+\subsection{Le recrutement}
+
+\index{Recrutement}
+Le recrutement a été grandement facilité par le fait que les utilisateurs étaient mes collègues.
+Je n'ai même pas eu à prospecter, puisque le commanditaire lui-même m'a proposé des gens à interroger,
+suivant les critères suivants :
+\begin{itemize}
+\item le métier ;
+\item l'ancienneté ;
+\item le niveau de responsabilités.
+\end{itemize}
+En essayant de varier « suffisamment » chaque profil, et en séparant nettement les nouveaux arrivants (\foreign{newcomers})
+des autres.
+
+J'ai systématiquement recouru au \foreign{chat} en essayant de donner à mon message initial
+une tournure de convivialité informelle, espérant par là mettre mon interlocuteur à l'aise.
+J'ai simplement mentionné mon statut d'expert en recherche UX, de manière à donner
+une « garantie » minimale de sérieux à la sollicitation.
+
+\lfloatimage{message-contact-intranet}{}{Message de prise de contact}
+
+En tout cas, ma démarche a toujours été accueillie aimablement et avec prévenance,
+ce qui peut s'expliquer en partie par le fait que les interviewés étaient payés pour me donner de leur temps.
+
+\subsection{Le déroulement}
+
+Les entretiens se sont déroulés en deux parties : d'abord un audit de l'intranet existant, puis les besoins en information.
+
+Ces entretiens ont pour la plupart été menés à deux : l'un posant les questions et l'autre prenant les notes,
+en veillant à alterner les rôles entre Fatima et moi. Un jour, Pauline a aussi effectué la prise de notes,
+et une autre fois, je me suis retrouvé seul à mener l'entretien.
+
+Des enregistrements ont été pris systématiquement, avec une vidéo de la personne interrogée quand l'entretien
+se déroulait en visio-conférence, et un audio quand l'entretien avait lieu en présentiel.
+
+\subsection{La prise de notes}
+
+\index{Notes}
+Nous avions un fichier Excel où centraliser la prise de notes, avec un onglet par participant, et une ligne par question.
+
+\lfloatimage{intranet-notes-fanny}{}{Extrait des notes d'entretien sur l'intranet}
+
+Deux enquêteurs, deux styles de prise de notes.
+Fatima notait mot par mot très exactement les phrases marquantes entendues durant l'entretien.
+Pour ma part, je reformule de manière à synthétiser l'idée générale énoncée.
+
+Mon maître de stage est adepte de la prise de notes exacte.
+La notation mot par mot donne la possibilité d'extraire plus facilement des \foreign{verbatims},
+citations rigoureuses, donc marquées du noble sceau de la vérité.
+Pour ma part, j'ai largement fait usage de la citation exacte dans ce mémoire. Mais davantage comme un moyen de rendre
+la rédaction dynamique que comme élément de raisonnement,
+puisque de toute manière, replacer une phrase dans un nouveau contexte est déjà l'interpréter.
+
+% Mouais. Pas évident. À reprendre.
+%De toute manière, sortir une phrase de son contexte est déjà acte d'interprétation.
+%Or on ne va pas transcrire l'intégralité d'un entretien ; déjà parce que c'est harassant, ensuite parce que c'est illisible,
+%et enfin parce que l'ordinateur le fait maintenant suffisamment bien.
+%À mon sens, la notation de \foreign{verbatims} est d'une rigueur un peu illusoire.
+%L'interprétation permet la synthèse, et c'est déjà commencer le travail que d'interpréter.
+
+%L'intérêt principal du \foreign{verbatim} est de rendre compte du sentimentde l'interlocuteur.
+%S'il dit « merde », le mot lui-même a davantage de force qu'une description.
+
+\subsection{L'audit du site existant}
+
+\lfloatimage{intranet-avant}{}{L'intranet initial}
+
+%On le rappelle, cet audit, dont une capture d'écran est proposée en figure~\ref{fig:intranet-avant}
+%a été réalisé en seconde moitié d'entretien.
+
+Le premier enseignement des entretiens a été qu' aucune des personnes interrogées n'utilisait cet intranet,
+universellement désigné comme « ah oui, le site de Salomé » ;
+ce qui révèle un manque total d'appropriation de la part des utilisateurs.
+
+Nous leur avons donc demandé systématiquement d'ouvrir la page et de faire des commentaires à chaud.
+Les résultats suivants ont été obtenus :
+\begin{description}
+\item[Ce site est laid]
+	Avec des réflexions accompagnées d'un sourire moqueur telles que :
+	« Ça n'a manifestement pas été fait par quelqu'un du métier. »
+	ou encore « Décidément, vous aimez le Comic~Sans ! »
+\item[Ce site est daté]
+	Ce qui est absolument indéniable, la dernière actualité, par laquelle s'ouvre le site,
+	étant un rappel des mesures sanitaires en décembre \numeral{2021}.
+\item[Ce site contient des informations inutiles]
+	Du moins pour l'utilisateur. Par exemple, comment commander des capsules à la machine à café.
+	Quand on se place du point de vue du directeur de site, qui a pour soin que tout le monde
+	travaille dans les meilleures conditions matérielles possibles, on comprend mieux.
+\item[Ce site est beugué]
+	Ou plus exactement, certaines sections ne sont pas accessibles en raison de problèmes de droits.
+	En effet, il s'agit d'un Google~Site, dont le contenu se trouve sur des espaces partagés dont les droits évoluent.
+\item[Ce site ne répond à aucun besoin] Quelques propos (« je n'ai pas besoin d'un intranet », ou bien
+	« nous avons déjà tellement d'outils ! ») montrent clairement que les gens se débrouillent autrement.
+\end{description}
+
+Deux biais se sont présentés, tous deux liés à la présence de professionnels parmi mes utilisateurs.
+Deux challenges qui auraient pu être formateurs pour moi, mais dont je n'ai pas réussi totalement à me tirer.
+
+Le premier, c'est ma position de stagiaire face à des chercheurs UX ou designers d'interface.
+Une personne interrogée a cru nécessaire de profiter de l'entretien pour m'enseigner le métier,
+plutôt que de répondre à mes questions concernant son expérience.
+
+Le deuxième est venu de gens ayant leur métier en tête pour faire des remarques liées aux bonnes pratiques
+de leur secteur avant de voir les besoins d'utilisabilité.
+Je me doute qu'un informaticien ne peut regarder qu'avec mépris une application conçue par Google~Site.
+De même qu'un designer verra au premier coup d'œil que la palette de couleurs employée n'est pas à la mode,
+quand bien même elle serait tout à fait utilisable.
+Ce biais a été rendu encore plus subtil pour des professionnels de l'utilisabilité. Dire ce que disent les traités
+plutôt que de considérer sa propre expérience.
+
+\section{Le questionnaire}
+
+\index{Questionnaire}
+\index{Sondage|see{Questionnaire}}
+Conformément à ce qui avait été promis, j'ai donc publié un questionnaire, tout en sentant un désengagement
+de mon maître de stage, qui n'en voyait pas l'utilité.
+
+Son propre parcours fournit une explication à cet égard :
+Elle a travaillé précédemment chez Ipsos, où elle s'est fait idée élevée des métiers
+de la donnée, qu'elle a vu pratiqués de manière très professionnelle.
+Aussi, il lui semble inconcevable qu'une équipe de recherche utilisateur se lance dans des analyses quantitatives.
+
+Pour ma part, il me semble qu'un questionnaire mettant en œuvre un si faible nombre de personnes n'a aucune valeur
+statistique, ce qui fait qu'on ne peut le considérer comme du quantitatif (cf.~partie~\ref{part:quanti-définition}).
+Par conséquent, pourvu qu'on ne donne jamais un statut scientifique aux résultats obtenus, ils peuvent constituer une
+entrée intéressante ne nécessitant aucune compétence mathématique autre qu'un calcul de moyenne pour être mise en œuvre.
+
+\subsection{Questions}
+
+\index{Grille d'entretien}
+Sa seule contribution a été de retoucher quelques questions afin d'être partie prenante de cette démarche
+qui lui a été imposée à contrecœur par l'indépendance avec laquelle je me suis lancé dans le sujet,
+de rédiger une introduction à destination des employés de la {\factory} et d'en proposer une remarquablement biaisée,
+dont les résultats parlent d'eux-mêmes (cf.~figure~\ref{fig:intranet-résultat-question-magique}).
+
+\lfloatimage{intranet-résultat-question-magique}{}{Si tous vos désirs étaient exaucés…}
+
+%Pour ma part, je pense que personne n'ira jamais sur cet intranet, qui ne répondra à aucun besoin,
+%les canaux pour s'informer ayant déjà été installés par les employés eux-mêmes.
+%Voilà un message que j'ai toujours eu en tête, sans avoir jamais réussi à le faire passer (j'ai simplement essayé
+%de « sonder un peu le terrain).
+
+Quant au reste des questions, les plus pertinentes ont été celles de profil (mais en même temps, elles sont obligatoires)
+\footnote{Je n'en publierai pas les résultats pour éviter de donner les effectifs et la répartition de la {\factory} ;
+c'est, je pense, le seul aspect « confidentiel » de ce projet.}.
+Mais aussi celles sur l'utilisation du site : Y êtes-vous allé au cours des six derniers mois ?
+
+Les questions de contenu (que voudriez-vous voir apparaître ?) relèvent des questions délicates de l'entretien
+visant à demander des résultats à l'utilisateur. De faire notre travail, en somme.
+Nous avons donc eu toutes les réponses imaginables, en fonction de la sensibilité de la personne interrogée :
+Une personne du métier de la communication avait peur que notre site vole son travail.
+Une autre avec une sensibilité portée vers l'écologie souhaitait que nous parlions de recyclage, etc.
+
+%\index{sondage}
+%J'ai répondu au commanditaire que nos utilisateurs ne savaient pas ce qu'ils voulaient, ce qui est un truisme.
+%Si nous sommes payés pour comprendre le besoin de l'utilisateur, c'est bien qu'il ne suffit pas pour mener une enquête
+%de demander son opinion au premier venu. On peut le faire en question ouverte dans un entretien, si on s'aperçoit
+%de la finesse de ses analyses, mais en question d'un sondage, c'est tout à fait stérile.
+
+\subsection{Résultats}
+
+\subsubsection{Résultats bruts}
+
+Qu'avons-nous appris, finalement, en laissant de côté les questions biaisées et inutiles ?
+\begin{enumerate}
+\item que personne n'utilise ce site ;
+\item que personne ne connaît l'existence de ce site ;
+\item qu'il y a une proportion importante de nouveaux arrivants parmi nos utilisateurs.
+\end{enumerate}
+
+En somme, rien que nous ne sachions déjà :
+les points 1 et 2 avaient déjà été obtenus en entretien.
+Quant au 3{\ieme}, nous n'avions pas besoin d'un sondage pour le savoir,
+puisqu'il suffisait de le demander à la RH ou d'effectuer une requête sur la base d'employés.
+Mais nous nous en doutions, en observant la jeunesse des profils autour de nous.
+
+\index{Questionnaire}
+Ce sondage a donc été parfaitement inutile.
+Ceci dit, je n'en ai rien conclu quant aux sondages dans le cas général.
+Dans un autre cas, il aurait pu l'être.
+
+% Vrai, mais déjà dit précédemment
+%Enfin, remarquons qu'ici, c'était un simple moyen d'enquête, ne relevant pas des méthodes statistiques,
+%vu le faible nombre de participants.
+%Mais si ç'avait été le cas, je pense avoir une formation scientifique suffisante pour me lancer.
+
+\section{Mes conclusions}
+
+\subsection{Les résultats}
+
+Nous avons constaté un désintérêt quasi général pour ce projet de site,
+ce que je n'aurais jamais pu prendre la responsabilité de dire directement au client,
+en raison du caractère timoré de mon chef et de l'obstination de mon maître de stage.
+
+\subsection{Mes recommandations}
+
+J'ai présenté la synthèse de la recherche UX sous forme de \emph{recommandations}, c'est-à-dire
+de points à respecter afin de créer une plate-forme de partage d'informations viable
+\emph{dans le contexte de la {\digfactory}}.
+Afin de ne pas nous fermer de perspectives, j'ai d'ailleurs tâché systématiquement dans ma présentation
+de remplacer le mot « intranet » par « plate-forme » ou « canal » d'information.
+
+Les voici, telles que présentées au client :
+\begin{description}
+\item[Proposer du contenu persistant]
+	En effet, Fabien n'était pas prêt à alimenter du nouveau contenu toutes les semaines,
+	ce qui est pourtant critique pour un site d'actualités.
+\item[Proposer du contenu statique]
+	En effet, la {\factory} n'est pas prête à investir des ressources pour maintenir et déboguer des fonctionnalités dynamiques.
+\item[Proposer du contenu original]
+	Sinon, les employés n'ont aucune raison d'aller sur notre plate-forme, ayant déjà l'habitude
+	d'autres canaux.
+\item[Proposer du contenu ciblé]
+	Une des raison de l'échec du précédent intranet étant l'absence de « ligne éditoriale ».
+	Les visiteurs étaient alors systématiquement déçus, ne sachant ce qu'ils allaient pouvoir y trouver.
+\item[Ne pas appeler ce site un intranet]
+	En effet, ce terme est déjà utilisé pour nommer d'autres sites internet du groupe
+	et véhicule beaucoup d'attentes que nous n'allions pas pouvoir tenir
+	(actualités ou communication entre salariés, par exemple),
+	comme l'a clairement montré l'audit de l'intranet existant.
+\end{description}
+
+\subsection{Les interventions de ma hiérarchie}
+
+Bien que gardant l'humilité du novice face à des professionnels expérimentés, j'ai fait face dans mon étude
+à des injonctions hiérarchiques de la part de gens n'ayant ni mené les entretiens ni lu leurs résultats.
+J'ai donc considéré dans mon for intérieur leurs demandes comme relevant de leur opinion et non d'une démarche
+de recherche utilisateur.
+
+%Cet épisode m'a aussi suggéré une discrète opposition entre Simon et Vanessa, mais que je me suis toujours refuséà
+%exploiter.
+\paragraph{Un Google~Drive}
+Pour Simon, un site ne sert à rien, mais il vaut mieux un Google~Drive contenant des tutoriels et documents d'aide.
+L'idée n'est pas bête : en effet, un Drive pourrait permettre de profiter des fonctionnalités
+de gestion documentaire proposée par la suite logicielle de Google, universellement utilisée chez {\airliquide}.
+Peut-être que cela favoriserait l'appropriation de notre outil par les employées, qui pourraient
+référencer, copier et transmettre les documents.
+Puisque c'est comme cela que tout le monde travaille au quotidien, le Drive s'insérerait dans les habitudes
+des employés, plutôt qu'un nouveau site, perçu généralement dans les entretiens comme l'outil de trop.
+La RH elle-même communique les informations d'accueil sur un document placé dans un espace virtuel dédié.
+Vanessa, toutefois, a pensé que c'était une mauvaise idée, un Drive étant une solution trop sommaire
+et indigne des compétences en design de Fatima. L'idée du Drive a donc été brutalement oubliée,
+et nul n'en a plus jamais parlé, bien que je l'aie officiellement présentée au client.
+
+\paragraph{Un persona responsable de site}
+Simon m'a aussi demandé au détour d'une réunion un nouveau persona,
+condensé de Fabien, le responsable de site, et d'Élise, la RH, à qui les employés adressent toujours les mêmes questions.
+L'ajout de ce persona était une mauvaise idée, parce que ne constituant pas un « profil » d'utilisateur.
+On ne mène pas une étude sérieuse en n'interrogeant qu'une seule personne.
+\footnote{C'est un travers que j'ai observé à une autre occasion à la {\factory} :
+établir un persona par personne interrogée, sur l'étude d'un produit de sciences des données très mal compris
+par l'équipe.}
+
+\paragraph{Un « anti-persona »}
+Simon a aussi évoqué un persona qui n'utiliserait probablement jamais le site.
+Ce persona a été intégré au persona expérimenté, que j'ai décrit comme n'ayant pas besoin de site.
+Mais Vanessa a refusé cette conclusion, essayant de lui trouver un cas d'usage,
+alors que j'étais prêt à proposer un site n'ayant d'utilité que pour les nouveaux arrivants.
+Elle avait probablement raison, en ce sens que mon étude avait plus permis d'analyser les causes de l'échec
+du précédent site plutôt que de trouver des besoins du quotidien à intégrer à une nouvelle plate-forme.
+
+\section{Définition du contenu}
+
+\subsection{La liste des questions}
+
+% Fabien s'est plaint de toujours devoir répondre aux mêmes questions
+
+Au moment de converger et de proposer du contenu destiné à constituer cette plate-forme d'informations,
+nous nous sommes mis à la place du commanditaire, le responsable de site, en nous disant qu'il attendait
+de ce site un allègement de ses sollicitations quotidiennes pour des questions de procédure.
+
+Pauline a alors eu une excellente idée : laisser un fichier au commanditaire et à la RH
+où ils pourraient noter les questions qui leur étaient régulièrement posées.
+Élise, la RH, a rempli les cinq questions qu'on connaissait déjà, et Julien n'a rien rempli du tout.
+Pas de quoi faire un site internet, en somme.
+
+\lfloatimage{intranet-recensement-questions}{}{Recensement des questions}
+
+Son manque d'implication dans cette phase de collecte m'a conforté dans mon impression personnelle de l'inutilité
+de ce projet.
+
+%Mon maître de stage, n'arrivant pas à se détacher de l'idée d'un intranet,
+J'ai été missionné pour faire passer une nouvelle série d'entretiens visant à connaître le contenu du site.
+Cette fois, plus question de comprendre les besoins de l'utilisateur, mais lui poser crûment une question
+par champ de persona.
+
+\subsection{Une nouvelle série d'entretiens}
+
+Mon maître de stage, voyant l'échéance arriver et désirant accélérer la convergence, a pris les choses en main,
+a modifié mes personas et m'a dicté un nouveau guide, constitué d'une question par champ de persona, à poser
+très rigoureusement à la suite en entretien, m'a-t-elle dit, non sans me préciser que la méthode doit parfois se soumettre
+aux contraintes de l'entreprise.
+
+Une dernière question était supposée nous éclairer définitivement sur le contenu attendu,
+puisque la première série d'entretiens n'avait rien permis de conclure à ce sujet, en raison de son caractère trop
+évaluatif du précédent produit :
+« Quelles sont les trois informations que vous voudriez voir apparaître… »
+
+J'ai contacté six personnes de chaque profil (ancien et nouvel arrivant), que j'ai interrogées rapidement suivant la
+forme qui m'a été demandée, ce qui m'a pris 10 minutes à chaque fois. Puis j'ai consacré le reste de l'entretien
+à insister sur le quotidien de chaque utilisateur, en faisant davantage usage de la narration, et en me reposant sur
+un autre guide d'entretien rédigé pour mon propre compte.
+
+J'ai obtenu les informations de contenu sans même avoir à poser la rassurante question du « top 3 »,
+qui, décidément, m'a semblé incontournable tout au long de mon stage sur toutes sortes de sujets.
+En revanche, afin de contenter toutes les parties prenantes du sujet, j'ai rempli un tableau en y répertoriant
+les thèmes et en y cochant chaque mention.
+J'ai volontairement éliminé les demandes que nous ne pouvions satisfaire, comme les actualités.
+
+Ma surprise pendant cette phase d'entretiens a été de découvrir la nécessité d'un organigramme ;
+les salariés les plus jeunes désiraient unanimement un moyen de connaître l'organisation de la {\factory}
+en un coup d'œil.
+C'est la demande la plus impérieuse et la plus fréquente à m'avoir été formulée par les nouveaux arrivants.
+
+\section{Bilan personnel}
+
+\subsection{Le résultat final}
+
+Une semaine avant le départ de Fabien à un autre poste dans une autre entité,
+Fatima a présenté suite à nos conclusions un squelette de site sans contenu, laissé au prochain responsable du bâtiment.
+Il est possible que personne ne s'y intéressera, et qu'il mourra ainsi sans jamais avoir pris son envol.
+
+Quelques captures d'écran sont données en annexe.
+L'absence de contenu le rend très austère, presque de l'ordre de la maquette.
+Sa plus-value par rapport au site précédent est :
+\begin{enumerate}
+\item d'une part son design, plus épuré et moins sombre ;
+\item d'autre part ses thèmes de contenu, plus utiles aux employés.
+\end{enumerate}
+
+\subsection{Ce qui s'est bien passé}
+
+Mon passage chez {\airliquide} m'a permis de pratiquer largement l'entretien.
+J'ai constaté que j'avais du goût et du talent pour cela, et notamment un sens de « l'humain » qui m'y a bien aidé.
+Discuter est une chose qui m'intéresse, et, de par ma longue pratique artistique,
+observer les spécificités de chaque individu me passionne.
+De plus, mon statut de professionnel de l'UX a bien été accepté par les personnes interrogées,
+qui m'ont toutes reçu très volontiers.
+Ma première satisfaction sur ce projet a donc été personnelle.
+
+Enfin, le travail au sein de notre petite équipe de trois personnes s'est déroulé sans heurt,
+chacun sachant ce qu'il devait faire, et personne n'ayant voulu empiéter sur les prérogatives de ses collègues.
+La communication a été transparente et régulière. Aussi avons-nous tenu les délais.
+
+Je suis aussi satisfait d'avoir impliqué ma collègue du design, en « élargissant » un peu les consignes qui m'ont
+été données initialement. C'était une bonne idée qui nous a permis de rester alignés jusqu'à la fin du projet,
+ce qui aurait été plus compliqué si je m'étais contenté de lui livrer le résultat final avant implémentation.
+
+\subsection{Ce qui aurait mieux pu se passer}
+
+Mon plus grand regret sur ce projet a été la conviction grandissante que j'ai eue de son inutilité au fil de l'étude,
+sans toutefois réussir à la faire partager au commanditaire, mon maître de stage et mon chef
+ayant souhaité « jouer le jeu » jusqu'au bout pour soigner leur propre image professionnelle auprès de leur hiérarchie.
+Pourtant, le commanditaire, lui, bien qu'initiateur du projet, était ouvert à tout ce que nous aurions pu
+lui proposer, et le site n'était pour lui qu'une idée soumise à notre appréciation.
+
+Je regrette aussi de ne pas avoir adopté assez tôt de partis-pris nets.
+Ce que je mets principalement sur le compte d'un manque d'assurance lié à mon statut de novice. 
+N'étant pas certain de la démarche à suivre, je n'ai pas osé trop m'engager dans un premier temps,
+de peur de me discréditer, ce qui a suscité des recommandations étrangères à mon étude.
+
+En réalité, comme déjà expliqué, l'étude ne donne jamais \emph{la} réponse de manière indiscutable ;
+c'est au chercheur UX de se mettre à la place de son commanditaire et de prendre le risque de réaliser ses attentes,
+ce que j'ai fait, mais un peu tard.
+
+Enfin, bien que tel n'ait pas été mon rôle officiel, les métiers étant très segmentés à la {\factory},
+puisque j'ai impliqué le design dans la recherche UX, il est dommage que je n'aie eu moi aussi de place
+dans les premières phases du design, qui, je le trouve, a trop mis les éléments d'interface sur le même plan,
+sans essayer de les hiérarchiser suivant les attentes des utilisateurs.
